@@ -1,11 +1,8 @@
 using System.Collections.Generic;
 using System.Linq;
-using System;
 using UnityEditor;
 using UnityEditor.Animations;
 using UnityEngine;
-using VRC.SDK3.Avatars.Components;
-using VRC.SDKBase;
 
 namespace top.kuriko.Unity.Common
 {

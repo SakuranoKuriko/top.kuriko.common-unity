@@ -5,7 +5,6 @@ using UnityEngine;
 using System.Reflection;
 using UnityEditor;
 using top.kuriko.Common;
-using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 

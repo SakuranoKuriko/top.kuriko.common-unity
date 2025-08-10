@@ -1,8 +1,6 @@
-using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text.RegularExpressions;
-using UnityEditor;
 using USProp = UnityEditor.SerializedProperty;
 namespace top.kuriko.Unity.Common.Editor
 {
