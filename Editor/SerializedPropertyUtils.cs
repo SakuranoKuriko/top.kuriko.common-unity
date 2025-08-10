@@ -1,4 +1,3 @@
-#if UNITY_EDITOR
 using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
@@ -53,4 +52,3 @@ namespace top.kuriko.Unity.Common.Editor
         => p.AsTyped<object>().FindProperty<T>(paths);
     }
 }
-#endif

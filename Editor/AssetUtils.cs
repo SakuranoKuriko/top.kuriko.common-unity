@@ -1,4 +1,3 @@
-#if UNITY_EDITOR
 using System.IO;
 using top.kuriko.Common;
 using UnityEditor;
@@ -28,4 +27,3 @@ namespace top.kuriko.Unity.Common.Editor
         }
     }
 }
-#endif

@@ -1,4 +1,3 @@
-#if UNITY_EDITOR
 using System;
 using UnityEditor;
 using UnityEngine;
@@ -18,4 +17,3 @@ namespace top.kuriko.Unity.Common.Editor
         }
     }
 }
-#endif

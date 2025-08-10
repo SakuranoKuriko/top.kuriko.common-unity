@@ -1,4 +1,3 @@
-#if UNITY_EDITOR
 using USProp = UnityEditor.SerializedProperty;
 using UObj = UnityEngine.Object;
 using System;
@@ -173,4 +172,3 @@ namespace top.kuriko.Unity.Common.Editor
         public static implicit operator T(SerializedProperty<T> p) => p.Value;
     }
 }
-#endif

@@ -1,4 +1,3 @@
-#if UNITY_EDITOR
 using UnityEditor;
 
 namespace top.kuriko.Unity.Common.Editor
@@ -12,4 +11,3 @@ namespace top.kuriko.Unity.Common.Editor
         public static float CheckBoxSize = InlineHeight - 4;
     }
 }
-#endif

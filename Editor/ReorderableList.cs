@@ -1,4 +1,3 @@
-#if UNITY_EDITOR
 using System;
 using System.Collections.Generic;
 using UnityEditor;
@@ -88,4 +87,3 @@ namespace top.kuriko.Unity.Common.Editor
         public virtual SerializedProperty<T> GetArrayElementAtIndex(int index) => list.serializedProperty.GetArrayElementAtIndex(index);
     }
 }
-#endif
