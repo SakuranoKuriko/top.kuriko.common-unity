@@ -1,8 +1,8 @@
 {
-    "name": "top.kuriko.common.Editor",
+    "name": "top.kuriko.Common.Editor",
     "rootNamespace": "",
     "references": [
-        "top.kuriko.common"
+        "top.kuriko.Common"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],
