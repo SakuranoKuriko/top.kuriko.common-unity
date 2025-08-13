@@ -5,8 +5,9 @@
   "description": "SakuranoKuriko's Common Libraries",
   "author": {
     "name": "SakuranoKuriko",
+    "email": "mao.liz.baka@gmail.com",
     "url": "https://github.com/SakuranoKuriko"
   },
-  "url" : "",
+  "url" : "https://github.com/SakuranoKuriko/top.kuriko.common-unity/",
   "unity": "2022.3"
 }
