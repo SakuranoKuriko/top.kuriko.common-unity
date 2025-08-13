@@ -65,7 +65,7 @@ namespace top.kuriko.Unity.Common.Editor
                 drawElementCallback?.Invoke(new(rect.x + 5, rect.y, rect.width - 30, rect.height), index, isActive, isFocused);
 
                 rect.xMin = rect.width + 16f - (EditorGUI.indentLevel - prop.depth) * 15f;
-                if (GUI.Button(new(rect.x, rect.y + 3, 20, MathF.Min(rect.height, EditorLayout.InlineHeight)), Styles.SubContent, Styles.SubStyle))
+                if (GUI.Button(new(rect.x, rect.y + 2, 20, MathF.Min(rect.height, EditorLayout.InlineHeight)), Styles.SubContent, Styles.SubStyle))
                 {
                     prop.serializedObject.UpdateIfRequiredOrScript();
                     prop.DeleteArrayElementAtIndex(index);

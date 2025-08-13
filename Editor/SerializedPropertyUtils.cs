@@ -1,5 +1,7 @@
 using System.Collections.Generic;
+using System.IO;
 using System.Linq;
+using System.Text;
 using System.Text.RegularExpressions;
 using USProp = UnityEditor.SerializedProperty;
 namespace top.kuriko.Unity.Common.Editor
@@ -44,7 +46,7 @@ namespace top.kuriko.Unity.Common.Editor
         => p.AsTyped<object>().FindProperty<T>(path);
 
         public static SerializedProperty<T> FindProperty<T>(this USProp p, params string[] paths)
-        => p.AsTyped<object>().FindProperty<T>(paths);
+        => paths.Length > 0 ? p.AsTyped<object>().FindProperty<T>(paths) : throw new System.ArgumentException();
 
         public static SerializedProperty<T> FindProperty<T>(this USProp p, IEnumerable<string> paths)
         => p.AsTyped<object>().FindProperty<T>(paths);
