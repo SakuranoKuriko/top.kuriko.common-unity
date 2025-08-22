@@ -46,7 +46,7 @@ namespace top.kuriko.Unity.Common.Editor
 
         public int maxViewSize = int.MaxValue;
 
-        public ReorderableList(SerializedProperty prop) => list = new(prop.serializedObject, prop, true, true, false, false)
+        public ReorderableList(SerializedProperty prop) => list = new(prop.serializedObject, prop, true, true, true, true)
         {
             drawHeaderCallback = rect =>
             {
@@ -73,8 +73,6 @@ namespace top.kuriko.Unity.Common.Editor
                 }
             },
             onReorderCallbackWithDetails = (list, oldIndex, newIndex) => onReorderCallbackWithDetails?.Invoke(list, oldIndex, newIndex),
-            footerHeight = 0,
-            drawFooterCallback = _ => { },
             onRemoveCallback = list => onRemoveCallback?.Invoke(list),
         };
 
